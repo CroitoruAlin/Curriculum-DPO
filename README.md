@@ -1,9 +1,11 @@
 # Curriculum Direct Preference Optimization for Diffusion and Consistency Models - CVPR 2025
 
-This is the official repository of the paper "Curriculum Direct Preference Optimization for Diffusion and Consistency Models", accepted at CVPR 2025.
+This is the official repository of the paper "Curriculum Direct Preference Optimization for Diffusion and Consistency Models", accepted at CVPR 2025. Code for the enhanced Curriculum-DPO++ is on <a href='https://github.com/CroitoruAlin/Curriculum-DPO/tree/plusplus'>this branch</a>.
 
 <a href='https://croitorualin.github.io/cl-dpo/'><img src='https://img.shields.io/badge/Project-Page-Green'></a>
 <a href='https://arxiv.org/pdf/2405.13637'><img src='https://img.shields.io/badge/Paper-Arxiv-red'></a>
+
+
 
 ## License
 
