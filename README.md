@@ -11,13 +11,13 @@ The code is published under the [CC BY-NC-SA 4.0 license](https://creativecommon
 
 ## Citation
 
-This repository contains the necessary code to run the experiments in the paper "Curriculum Direct Preference Optimization for Diffusion and Consistency Models". If you use this code in your research, please cite the corresponding paper:
+This repository contains the necessary code to run the experiments in the paper "Curriculum-DPO++: Direct Preference Optimization via Data and Model Curricula for Text-to-Image Generation". If you use this code in your research, please cite the corresponding paper:
 
 Florinel Alin Croitoru, Vlad Hondru, Radu Tudor Ionescu, Nicu Sebe, Mubarak Shah. Curriculum-DPO++: Direct Preference Optimization via Data and Model Curricula for Text-to-Image Generation. arXiv preprint arXiv:2602.13055, 2026.
 
 Bibtex:
 ```
-@inproceedings{Croitoru-CVPR-2025,
+@article{Croitoru-CVPR-2025,
       title="{Curriculum-DPO++: Direct Preference Optimization via Data and Model Curricula for Text-to-Image Generation}", 
       author={Florinel Alin Croitoru and Vlad Hondru and Radu Tudor Ionescu and Nicu Sebe and Mubarak Shah},
       year={2026},
