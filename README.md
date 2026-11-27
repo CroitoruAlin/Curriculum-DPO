@@ -1,6 +1,6 @@
-# Curriculum Direct Preference Optimization for Diffusion and Consistency Models - CVPR 2025
+# Curriculum-DPO++: Direct Preference Optimization via Data and Model Curricula for Text-to-Image Generation
 
-This is the official repository of the paper "Curriculum Direct Preference Optimization for Diffusion and Consistency Models", accepted at CVPR 2025.
+This is the official repository of the paper "Curriculum-DPO++: Direct Preference Optimization via Data and Model Curricula for Text-to-Image Generation", an extension of Curriculum-DPO (CVPR 2025).
 
 <a href='https://croitorualin.github.io/cl-dpo/'><img src='https://img.shields.io/badge/Project-Page-Green'></a>
 <a href='https://arxiv.org/pdf/2405.13637'><img src='https://img.shields.io/badge/Paper-Arxiv-red'></a>
@@ -13,15 +13,15 @@ The code is published under the [CC BY-NC-SA 4.0 license](https://creativecommon
 
 This repository contains the necessary code to run the experiments in the paper "Curriculum Direct Preference Optimization for Diffusion and Consistency Models". If you use this code in your research, please cite the corresponding paper:
 
-Florinel Alin Croitoru, Vlad Hondru, Radu Tudor Ionescu, Nicu Sebe, Mubarak Shah. Curriculum Direct Preference Optimization for Diffusion and Consistency Models. In Proceedings of CVPR (2025).
+Florinel Alin Croitoru, Vlad Hondru, Radu Tudor Ionescu, Nicu Sebe, Mubarak Shah. Curriculum-DPO++: Direct Preference Optimization via Data and Model Curricula for Text-to-Image Generation. arXiv preprint arXiv:2602.13055, 2026.
 
 Bibtex:
 ```
 @inproceedings{Croitoru-CVPR-2025,
-      title={Curriculum Direct Preference Optimization for Diffusion and Consistency Models}, 
+      title="{Curriculum-DPO++: Direct Preference Optimization via Data and Model Curricula for Text-to-Image Generation}", 
       author={Florinel Alin Croitoru and Vlad Hondru and Radu Tudor Ionescu and Nicu Sebe and Mubarak Shah},
-      year={2025},
-      booktitle={Proceedings of CVPR}
+      year={2026},
+      journal={arXiv preprint arXiv:2602.13055.}
 }
 ```
 
